@@ -1,6 +1,11 @@
 [user] # {{{
     name = Sun Wuan
     email = sunwuan@genscript.com
+# 只要远程仓库是 github.com，自动覆盖为个人邮箱配置
+[includeIf "hasconfig:remote.*.url:https://github.com/**"]
+    path = ~/.gitconfig-github
+[includeIf "hasconfig:remote.*.url:git@github.com:*/**"]
+    path = ~/.gitconfig-github
 [core]
     packedGitLimit = 512m
     packedGitWindowSize = 512m
