@@ -55,6 +55,8 @@ export ZK_NOTEBOOK_DIR="/sun/personal"
 # dotnet
 export DOTNET_TOOLS="/sun/.dotnet/tools/"
 export PATH="$DOTNET_TOOLS:$PATH"
+# backlog.md
+export BACKLOG_TUI_THEME="light"
 
 # vim: ft=zsh:
 
